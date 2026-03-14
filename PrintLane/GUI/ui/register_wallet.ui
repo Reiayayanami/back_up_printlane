@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>RegisterWallet</class>
+<widget class="QWidget" name="RegisterWallet">
+
+ <property name="styleSheet">
+ <string notr="true">
+
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QLabel{
+ font-size:22px;
+ }
+
+ QLineEdit{
+ font-size:18px;
+ padding:10px;
+ min-height:20px;
+ border:1px solid #888;
+ border-radius:6px;
+}
+
+ QPushButton{
+ font-size:24px;
+ border-radius:10px;
+ padding:10px;
+ }
+
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+ <property name="spacing">
+  <number>5</number>
+ </property>
+ <property name="leftMargin">
+  <number>60</number>
+ </property>
+ <property name="rightMargin">
+  <number>60</number>
+ </property>
+ <property name="topMargin">
+  <number>30</number>
+ </property>
+ <property name="bottomMargin">
+  <number>30</number>
+ </property>
+
+ <!-- TITLE -->
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>REGISTER WALLET</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:32px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <!-- NAME -->
+
+ <item>
+ <widget class="QLabel" name="label_name">
+ <property name="text">
+ <string>Name</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLineEdit" name="input_name"/>
+ </item>
+
+ <!-- COURSE -->
+
+ <item>
+ <widget class="QLabel" name="label_course">
+ <property name="text">
+ <string>Course</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLineEdit" name="input_course"/>
+ </item>
+
+ <!-- STUDENT NUMBER -->
+
+ <item>
+ <widget class="QLabel" name="label_student">
+ <property name="text">
+ <string>Student Number</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLineEdit" name="input_student"/>
+ </item>
+
+ <!-- BUTTONS -->
+
+ <item>
+ <layout class="QHBoxLayout">
+
+ <item>
+ <widget class="QPushButton" name="btn_scan">
+ <property name="text">
+ <string>SCAN QR</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#64b5f6;
+color:black;
+min-height:50px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_register">
+ <property name="text">
+ <string>REGISTER</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#2e7d32;
+color:white;
+min-height:50px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+ </item>
+
+<item>
+ <spacer name="buttonSpacer">
+  <property name="orientation">
+   <enum>Qt::Vertical</enum>
+  </property>
+  <property name="sizeHint" stdset="0">
+   <size>
+    <width>20</width>
+    <height>20</height>
+   </size>
+  </property>
+ </spacer>
+</item>
+
+<item>
+ <spacer name="cancelSpacer">
+  <property name="orientation">
+   <enum>Qt::Horizontal</enum>
+  </property>
+  <property name="sizeHint" stdset="0">
+   <size>
+    <width>20</width>
+    <height>20</height>
+   </size>
+  </property>
+ </spacer>
+</item>
+
+<item>
+ <spacer name="cancelSpacer">
+  <property name="orientation">
+   <enum>Qt::Horizontal</enum>
+  </property>
+  <property name="sizeHint" stdset="0">
+   <size>
+    <width>20</width>
+    <height>25</height>
+   </size>
+  </property>
+ </spacer>
+</item>
+
+ <!-- CANCEL -->
+ <item>
+ <widget class="QPushButton" name="btn_cancel">
+ <property name="text">
+ <string>CANCEL</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#d32f2f;
+color:white;
+min-height:30px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

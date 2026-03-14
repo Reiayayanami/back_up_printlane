@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>FileList</class>
+<widget class="QWidget" name="FileList">
+
+ <property name="styleSheet">
+ <string notr="true">
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QListWidget{
+ font-size:22px;
+ }
+
+ QPushButton{
+ font-size:22px;
+ border-radius:8px;
+ background-color:#cfcfcf;
+ }
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>Select File</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:28px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QListWidget" name="file_list"/>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_back">
+ <property name="text">
+ <string>BACK</string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

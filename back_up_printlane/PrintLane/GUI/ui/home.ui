@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>home_widget</class>
+ <widget class="QWidget" name="home_widget">
+
+  <property name="styleSheet">
+   <string notr="true">
+QWidget{
+background-color:#000000;
+color:white;
+font-family:"Times New Roman";
+}
+
+QPushButton{
+color:white;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+padding:15px;
+min-height:90px;
+background-color:#616161;
+}
+
+QPushButton:hover{
+background-color:white;
+}
+
+QPushButton:pressed{
+background-color:#aaaaaa;
+}
+   </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <property name="leftMargin">
+    <number>40</number>
+   </property>
+   <property name="rightMargin">
+    <number>40</number>
+   </property>
+   <property name="topMargin">
+    <number>30</number>
+   </property>
+   <property name="bottomMargin">
+    <number>30</number>
+   </property>
+   <property name="spacing">
+    <number>30</number>
+   </property>
+
+   <!-- PRINTLANE TITLE -->
+
+   <item>
+    <widget class="QLabel" name="label_brand">
+     <property name="font">
+      <font>
+       <family>Times New Roman</family>
+       <pointsize>28</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>PRINTLANE</string>
+     </property>
+    </widget>
+   </item>
+
+   <!-- SUBTITLE -->
+
+   <item>
+    <widget class="QLabel" name="label_subtitle">
+     <property name="font">
+      <font>
+       <family>Times New Roman</family>
+       <pointsize>18</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Self Service Printing and Photocopy</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <spacer name="verticalSpacer">
+ <property name="orientation">
+  <enum>Qt::Orientation::Vertical</enum>
+ </property>
+ <property name="sizeHint" stdset="0">
+  <size>
+   <width>20</width>
+   <height>40</height>
+  </size>
+ </property>
+</spacer>
+   </item>
+
+   <!-- START BUTTON -->
+
+   <item>
+    <widget class="QPushButton" name="btn_print">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>90</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">
+background-color:#e91e63;
+color:white;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+padding:15px;
+      </string>
+     </property>
+     <property name="text">
+      <string>START</string>
+     </property>
+    </widget>
+   </item>
+
+   <!-- WALLET BUTTON -->
+
+   <item>
+    <widget class="QPushButton" name="btn_wallet">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>90</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">
+background-color:#1976d2;
+color:white;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+padding:15px;
+      </string>
+     </property>
+     <property name="text">
+      <string>WALLET</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <spacer name="verticalSpacer_2">
+ <property name="orientation">
+  <enum>Qt::Orientation::Vertical</enum>
+ </property>
+ <property name="sizeHint" stdset="0">
+  <size>
+   <width>20</width>
+   <height>40</height>
+  </size>
+ </property>
+</spacer>
+   </item>
+
+   <item>
+ <widget class="QLabel" name="versionLabel">
+  <property name="text">
+   <string>V1</string>
+  </property>
+  <property name="alignment">
+   <set>Qt::AlignmentFlag::AlignRight</set>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+color:gray;
+font-size:12px;
+   </string>
+  </property>
+ </widget>
+</item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

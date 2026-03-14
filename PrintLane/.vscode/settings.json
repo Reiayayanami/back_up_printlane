@@ -1,0 +1,9 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": "venv-20260306T025939Z-1-001/venv/Lib/site-packages/numpy/_core/tests/examples/cython",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

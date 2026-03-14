@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>PrivacyNotice</class>
+<widget class="QWidget" name="PrivacyNotice">
+
+ <property name="styleSheet">
+ <string notr="true">
+
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QLabel{
+ font-size:22px;
+ }
+
+ QPushButton{
+ font-size:24px;
+ border-radius:10px;
+ padding:10px;
+ }
+
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>PRIVACY NOTICE</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:32px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLabel" name="label_text">
+ <property name="text">
+ <string>
+PrintLane will store your name and student number
+for wallet account functionality.
+
+This information will remain private and will not be
+shared or published at any cost.
+
+Do you consent to the storage of this information?
+ </string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="wordWrap">
+ <bool>true</bool>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <layout class="QHBoxLayout">
+
+ <item>
+ <widget class="QPushButton" name="btn_no">
+ <property name="text">
+ <string>I DO NOT CONSENT</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#d32f2f;
+color:white;
+min-height:80px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_yes">
+ <property name="text">
+ <string>PROCEED</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#2e7d32;
+color:white;
+min-height:80px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>JobSummary</class>
+<widget class="QWidget" name="JobSummary">
+
+ <property name="styleSheet">
+ <string notr="true">
+
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QLabel{
+ font-size:22px;
+ }
+
+ QRadioButton{
+ font-size:20px;
+ }
+
+ QPushButton{
+ font-size:24px;
+ font-weight:bold;
+ border-radius:10px;
+ padding:8px;
+ }
+
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <!-- TITLE -->
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>PRINT JOB SUMMARY</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:30px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <!-- FILE -->
+
+ <item>
+ <widget class="QLabel" name="label_filename">
+ <property name="text">
+ <string>File: -</string>
+ </property>
+ </widget>
+ </item>
+
+ <!-- PAGE INFO -->
+
+ <item>
+ <widget class="QLabel" name="label_pages">
+ <property name="text">
+ <string>Total Pages: -</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLabel" name="label_bw">
+ <property name="text">
+ <string>Black &amp; White Pages: -</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLabel" name="label_color">
+ <property name="text">
+ <string>Color Pages: -</string>
+ </property>
+ </widget>
+ </item>
+
+ <!-- PAGE SELECTION -->
+
+ <item>
+ <widget class="QLabel" name="label_select">
+ <property name="text">
+ <string>Select Pages</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <layout class="QHBoxLayout">
+
+ <item>
+ <widget class="QRadioButton" name="radio_all_pages">
+ <property name="text">
+ <string>Print All</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QRadioButton" name="radio_custom_pages">
+ <property name="text">
+ <string>Custom</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLineEdit" name="input_pages">
+ <property name="placeholderText">
+ <string>Example: 1-3</string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+ </item>
+
+ <!-- COST -->
+
+ <item>
+ <widget class="QLabel" name="label_cost">
+ <property name="text">
+ <string>Total Cost: ₱0</string>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:28px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <!-- BUTTONS -->
+
+ <item>
+ <layout class="QHBoxLayout">
+
+ <item>
+ <widget class="QPushButton" name="btn_cancel">
+ <property name="text">
+ <string>CANCEL</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#d32f2f;
+color:white;
+min-height:80px;
+font-size:26px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_proceed">
+ <property name="text">
+ <string>PROCEED TO PAYMENT</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#2e7d32;
+color:white;
+min-height:80px;
+font-size:26px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

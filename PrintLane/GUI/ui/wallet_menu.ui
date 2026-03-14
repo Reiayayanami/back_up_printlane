@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>WalletMenu</class>
+<widget class="QWidget" name="WalletMenu">
+
+ <property name="styleSheet">
+ <string notr="true">
+
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QLabel{
+ font-family:"Times New Roman";
+ }
+
+ QPushButton{
+ font-family:"Times New Roman";
+ font-size:22px;
+ font-weight:bold;
+ border-radius:12px;
+ padding:10px;
+ min-height:80px;
+ }
+
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>WALLET</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:32px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_login">
+ <property name="text">
+ <string>LOGIN</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#1976d2;
+color:white;
+min-height:80px;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_register">
+ <property name="text">
+ <string>REGISTER</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#616161;
+color:white;
+min-height:80px;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_back">
+ <property name="text">
+ <string>BACK</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#c62828;
+color:white;
+min-height:80px;
+font-family:"Times New Roman";
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

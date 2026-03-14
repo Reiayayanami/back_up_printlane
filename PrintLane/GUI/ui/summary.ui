@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>summary_widget</class>
+ <widget class="QWidget" name="summary_widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>800</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget {
+    background-color: #111111;
+    color: white;
+    font-family: "Times New Roman";
+}
+QLabel {
+    font-family: "Times New Roman";
+    font-size: 20px;
+}
+QPushButton {
+    font-family: "Times New Roman";
+    font-size: 22px;
+    font-weight: bold;
+    min-height: 80px;
+    border-radius: 12px;
+    padding: 10px;
+}
+</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing">
+    <number>14</number>
+   </property>
+   <property name="leftMargin">
+    <number>24</number>
+   </property>
+   <property name="topMargin">
+    <number>20</number>
+   </property>
+   <property name="rightMargin">
+    <number>24</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+
+   <item>
+    <widget class="QLabel" name="label_title">
+     <property name="text">
+      <string>PRINT JOB SUMMARY</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 28px; font-weight: bold;</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QFrame" name="frame_summary">
+     <property name="styleSheet">
+      <string notr="true">
+QFrame#frame_summary {
+    background-color: #1e1e1e;
+    border: 2px solid #444444;
+    border-radius: 14px;
+}
+</string>
+     </property>
+     <layout class="QVBoxLayout" name="summaryLayout">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <property name="leftMargin">
+       <number>18</number>
+      </property>
+      <property name="topMargin">
+       <number>18</number>
+      </property>
+      <property name="rightMargin">
+       <number>18</number>
+      </property>
+      <property name="bottomMargin">
+       <number>18</number>
+      </property>
+
+      <item>
+       <widget class="QLabel" name="label_bw">
+        <property name="text">
+         <string>File: -</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="label_color">
+        <property name="text">
+         <string>Print Type: -</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="label_paper">
+        <property name="text">
+         <string>Pages to Print: 0</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="label_total">
+        <property name="text">
+         <string>Total Cost: ₱0.00</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 26px; font-weight: bold;</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <property name="spacing">
+      <number>18</number>
+     </property>
+
+     <item>
+      <widget class="QPushButton" name="btn_cancel">
+       <property name="text">
+        <string>CANCEL</string>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #c62828; color: white;</string>
+       </property>
+      </widget>
+     </item>
+
+     <item>
+      <widget class="QPushButton" name="btn_proceed">
+       <property name="text">
+        <string>PROCEED TO PAYMENT</string>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #2e7d32; color: white;</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

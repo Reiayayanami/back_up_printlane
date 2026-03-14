@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./back_up_printlane/PrintLane"
+    ]
+}

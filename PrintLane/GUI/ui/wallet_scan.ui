@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>WalletScan</class>
+<widget class="QWidget" name="WalletScan">
+
+ <property name="styleSheet">
+ <string notr="true">
+
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QLabel{
+ font-size:26px;
+ }
+
+ QPushButton{
+ font-size:24px;
+ border-radius:10px;
+ }
+
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>SCAN WALLET QR</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:32px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLabel" name="label_instruction">
+ <property name="text">
+ <string>Please scan your QR code to login</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QLabel" name="label_placeholder">
+ <property name="text">
+ <string>[ QR Scanner Camera Placeholder ]</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:22px;color:gray;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_back">
+ <property name="text">
+ <string>BACK</string>
+ </property>
+ <property name="styleSheet">
+ <string>
+background-color:#bdbdbd;
+color:black;
+min-height:70px;
+ </string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

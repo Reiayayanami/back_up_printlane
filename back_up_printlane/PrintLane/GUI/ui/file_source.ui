@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>FileSource</class>
+<widget class="QWidget" name="FileSource">
+
+ <property name="styleSheet">
+ <string notr="true">
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QPushButton{
+ background-color:#cfcfcf;
+ color:black;
+ font-size:24px;
+ font-weight:bold;
+ border-radius:8px;
+ }
+
+ QPushButton:hover{
+ background-color:white;
+ }
+
+ QLabel{
+ font-size:22px;
+ }
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+ <item>
+ <widget class="QLabel" name="label_title">
+ <property name="text">
+ <string>Select File Source</string>
+ </property>
+ <property name="alignment">
+ <set>Qt::AlignCenter</set>
+ </property>
+ <property name="styleSheet">
+ <string>font-size:28px;font-weight:bold;</string>
+ </property>
+ </widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_usb">
+ <property name="text">
+  <string>USB FLASH DRIVE</string>
+ </property>
+ <property name="minimumSize">
+  <size>
+   <width>200</width>
+   <height>120</height>
+  </size>
+ </property>
+ <property name="styleSheet">
+  <string>
+background-color:#ff9ecf;
+color:black;
+font-size:24px;
+font-weight:bold;
+border-radius:8px;
+  </string>
+ </property>
+</widget>
+ </item>
+
+ <item>
+<widget class="QPushButton" name="btn_wifi">
+ <property name="text">
+  <string>WIFI FILE TRANSFER</string>
+ </property>
+ <property name="minimumSize">
+  <size>
+   <width>200</width>
+   <height>120</height>
+  </size>
+ </property>
+ <property name="styleSheet">
+  <string>
+background-color:#8fd3ff;
+color:black;
+font-size:24px;
+font-weight:bold;
+border-radius:8px;
+  </string>
+ </property>
+</widget>
+ </item>
+
+ <item>
+ <widget class="QPushButton" name="btn_back">
+ <property name="text">
+ <string>BACK</string>
+ </property>
+ </widget>
+ </item>
+
+ </layout>
+
+</widget>
+</ui>

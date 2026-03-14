@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>CopyNotice</class>
+<widget class="QWidget" name="CopyNotice">
+ <property name="geometry">
+  <rect>
+   <x>0</x>
+   <y>0</y>
+   <width>800</width>
+   <height>480</height>
+  </rect>
+ </property>
+
+ <property name="styleSheet">
+ <string notr="true">
+ QWidget{
+ background-color:black;
+ color:white;
+ font-family:"Times New Roman";
+ }
+
+ QPushButton{
+ font-size:26px;
+ font-weight:bold;
+ border-radius:10px;
+ padding:10px;
+ }
+
+ QLabel{
+ font-size:24px;
+ }
+ </string>
+ </property>
+
+ <layout class="QVBoxLayout">
+
+  <item>
+   <widget class="QLabel" name="label_notice">
+    <property name="text">
+     <string>
+PrintLane only produces photocopies in
+BLACK AND WHITE.
+     </string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+   </widget>
+  </item>
+
+  <item>
+   <widget class="QLabel" name="label_question">
+    <property name="text">
+     <string>Do you wish to proceed?</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+    <property name="styleSheet">
+     <string>font-size:28px; font-weight:bold;</string>
+    </property>
+   </widget>
+  </item>
+
+  <item>
+   <layout class="QHBoxLayout">
+
+    <item>
+     <widget class="QPushButton" name="btn_no">
+      <property name="text">
+       <string>NO</string>
+      </property>
+      <property name="styleSheet">
+       <string>
+background-color:#d32f2f;
+color:white;
+min-height:120px;
+font-size:32px;
+       </string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QPushButton" name="btn_yes">
+      <property name="text">
+       <string>YES</string>
+      </property>
+      <property name="styleSheet">
+       <string>
+background-color:#2e7d32;
+color:white;
+min-height:120px;
+font-size:32px;
+       </string>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </item>
+
+ </layout>
+</widget>
+<resources/>
+<connections/>
+</ui>
